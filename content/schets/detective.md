@@ -6,7 +6,7 @@ tags: ['dit is geen boom']
 varianten: []
 ---
 
-De regen sloeg, achter de geelgerookte lamellen, tegen het raam, en de trompet deed zo van: *wuwuwuwuwiiieee!* -- nou, dan wist je het wel. Hij schonk zich nog een glas wiskey in en leunde achterover in zijn stoel, zijn voeten op het bureau. Uitkijken dat hij de revolver niet op de grond schopte! Beter kon hij die in de la doen, maar dan: oppassen de asbak met zijn elleboog niet van het blad te stoten. 
+De regen sloeg, achter de geelgerookte lamellen, tegen het raam, en de trompet deed zo van: *wuwuwuwuwiiieee!* -- nou, dan wist je het wel. Hij schonk zich nog een glas whiskey in en leunde achterover in zijn stoel, zijn voeten op het bureau. Uitkijken dat hij de revolver niet op de grond schopte! Beter kon hij die in de la doen, maar dan: oppassen de asbak met zijn elleboog niet van het blad te stoten. 
 
 Zijn kantoor was één grote, mistige, melancholische, jazzy bende. Tussen de stapels dossiers, de papieren met koffiekringen, greep er één zijn aandacht.
 
