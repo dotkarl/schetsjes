@@ -15,7 +15,7 @@ Het was een theatertour, ze zaten rechts van het midden, hij en zijn moeder. Hij
 
 De anderen maakten geluiden van medelijden.
 
-'Maar dat is niet erg, hoor. Ze werkt tegenwoordig bij en uitgeverij, ze is chef audio. Ze maakt podcasts over boeken onder andere.'
+'Maar dat is niet erg, hoor. Ze werkt tegenwoordig bij een uitgeverij, ze is chef audio. Ze maakt podcasts over boeken onder andere.'
 
 Nora, begripvol, 'jullie hebben nog contact?'
 
